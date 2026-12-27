@@ -5,8 +5,8 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-CITY = "Islamabad"
-LAT, LON = 33.6844, 73.0479
+CITY = "Chakwal"
+LAT, LON = 32.93, 72.86
 BACKFILL_START = "2023-01-01"
 TIMEOUT = 30
 
